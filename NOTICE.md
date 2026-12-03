@@ -14,6 +14,8 @@ O aviso de copyright e de licença da Meshtastic também está no próprio `web/
 
 Meshtastic® is a registered trademark of Meshtastic LLC. Meshtastic software components are released under various licenses, see GitHub for details. No warranty is provided - use at your own risk.
 
+Meshtastic: https://meshtastic.org
+
 A GEOREDE é um projeto independente, não afiliado nem apoiado pela Meshtastic LLC.
 GEOREDE is an independent project, not affiliated with or endorsed by Meshtastic LLC.
 
@@ -26,11 +28,9 @@ Meshtastic, com o mesmo nome da versão:
 O servidor da GEOREDE guarda estes ficheiros para a atualização pela app, em `/firmware/`, junto da licença
 (`LICENSE-GPL-3.0.txt`) e de um `LEIA-ME.txt` com os links da fonte.
 
-## Suporte
-O suporte dos Geos e da app é dado pela GEOREDE (ola@georede.com). Não contactes o projeto Meshtastic nem os grupos da
-comunidade sobre a GEOREDE.
-Support for GEOREDE devices and the app comes from GEOREDE (ola@georede.com). Please don't contact the Meshtastic project
-or community groups about GEOREDE.
+## Suporte / Support
+O suporte dos Geos e da app é dado pela GEOREDE (ola@georede.com).
+Support for GEOREDE devices and the app is provided by GEOREDE (ola@georede.com).
 
 ## Bibliotecas de terceiros
 - **Capacitor** e **@capacitor-community/bluetooth-le**: MIT (instaladas pelo `npm install`, não incluídas aqui).
