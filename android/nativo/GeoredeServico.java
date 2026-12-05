@@ -223,7 +223,11 @@ public class GeoredeServico extends Service implements GeoredeCentral.Ouvinte {
         if (n.isEmpty() || "null".equals(n)) n = "Geo";
         String radio = String.valueOf(r.get("radio"));
         String t;
-        if ("ligado".equals(radio)) {
+        if ("ligado".equals(radio) && Boolean.TRUE.equals(r.get("ponte")) && PonteNucleo.NAO_DA_CONTA.equals(String.valueOf(r.get("estado")))) {
+            // 05/12/2026: dizia «Ligada ao teu Geo X · este Geo não é da tua conta», que se contradiz. Normalmente a
+            // página já mandou parar o serviço; isto fica para o caso de a página estar fechada.
+            t = "Ligada ao Geo " + n + ", que não é desta conta: não passa nada para o servidor. Abre a app e escolhe outro Geo.";
+        } else if ("ligado".equals(radio)) {
             t = "Ligada ao teu Geo " + n;
             String p = String.valueOf(r.get("estado"));
             if (Boolean.TRUE.equals(r.get("ponte"))) {

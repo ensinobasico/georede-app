@@ -47,6 +47,8 @@ public class PonteNucleo {
     private boolean ponteLigada = true;  // a app pode desligá-la (modo de emergência, sem conta)
     private long proximoPedido = 0;
     private long falhasSeguidas = 0;
+    /** 05/12/2026: o servidor respondeu 404: o Geo ligado não é da conta aberta na app. A página reconhece este texto. */
+    static final String NAO_DA_CONTA = "este Geo não é da tua conta";
     private String estadoPonte = "à espera do Geo";
     private long enviados = 0, recebidos = 0;
     private long vistoServidor = 0;
@@ -214,7 +216,7 @@ public class PonteNucleo {
             return out;
         }
         if (codigo == 404) {
-            estadoPonte = "este Geo não é da tua conta";
+            estadoPonte = NAO_DA_CONTA;
             proximoPedido = agora + PAUSA_404_MS;
             return out;
         }
