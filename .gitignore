@@ -7,3 +7,6 @@ android/android/
 google-services.json
 local.properties
 .env*
+android/georede-log*.txt
+*.antes-*
+*.depois-*
